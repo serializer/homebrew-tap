@@ -1,8 +1,8 @@
 class Moppy < Formula
-  desc "Menu bar app that cleans up what dev tools leave running"
+  desc "Quits idle apps, servers and tools you forgot were running"
   homepage "https://serializer.github.io/moppy/"
-  url "https://github.com/serializer/moppy/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "8bbcde7d37ec29a078890826a3f740bd51b9a114babd8cc0945b3816ab30c91d"
+  url "https://github.com/serializer/moppy/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "68c088cad3ebb052eea6e38ce800be4bb3e289500cb1bfe41a343727962b5d24"
   license "MIT"
   head "https://github.com/serializer/moppy.git", branch: "main"
 
