@@ -1,15 +1,15 @@
 class Moppy < Formula
   desc "Quits idle apps, servers and tools you forgot were running"
   homepage "https://serializer.github.io/moppy/"
-  url "https://github.com/serializer/moppy/archive/refs/tags/v0.1.6.tar.gz"
-  sha256 "cb01785a7f7347a9c74ea69c58bbd446c30877cc58cb812b271c0c912f7679e6"
+  url "https://github.com/serializer/moppy/archive/refs/tags/v0.1.7.tar.gz"
+  sha256 "6e8ddd3eed5f70c0129efa5df4822cc5857809c975f816025f46d0d65b23ee68"
   license "MIT"
   head "https://github.com/serializer/moppy.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/serializer/moppy/releases/download/v0.1.6"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma: "cbdc2b3d55dfbc683621ef47ff56b26b7101fd587d004b3463aeae8d5db05e81"
-    sha256 cellar: :any_skip_relocation, sonoma:       "cbdc2b3d55dfbc683621ef47ff56b26b7101fd587d004b3463aeae8d5db05e81"
+    root_url "https://github.com/serializer/moppy/releases/download/v0.1.7"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "7b3425887ec206123f38bf0a69dc86a8f96113ba62cee12984f15b8de6b75db6"
+    sha256 cellar: :any_skip_relocation, sonoma:       "7b3425887ec206123f38bf0a69dc86a8f96113ba62cee12984f15b8de6b75db6"
   end
 
   depends_on xcode: ["16.0", :build]
