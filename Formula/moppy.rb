@@ -15,6 +15,13 @@ class Moppy < Formula
   depends_on xcode: ["16.0", :build]
   depends_on macos: :sonoma
 
+  # Elsewhere Mole has no bottle and would have to be built, so Moppy installs it when it's first needed.
+  on_sequoia :or_newer do
+    on_arm do
+      depends_on "mole"
+    end
+  end
+
   def install
     # A bottle has to run on every Mac. Otherwise build only for this one.
     archs = build.bottle? ? ["--arch", "arm64", "--arch", "x86_64"] : []
