@@ -1,8 +1,8 @@
 class Moppy < Formula
   desc "Quits idle apps, servers and tools you forgot were running"
   homepage "https://serializer.github.io/moppy/"
-  url "https://github.com/serializer/moppy/archive/refs/tags/v0.1.3.tar.gz"
-  sha256 "b65cbfbc4850691beec4d0734b7760f9f27e12df5da5d7e32a4e838211948330"
+  url "https://github.com/serializer/moppy/archive/refs/tags/v0.1.5.tar.gz"
+  sha256 "84c23d0dca76f5d2daea930260dffa170e3c102dc0457e640222eb4132f80fa6"
   license "MIT"
   head "https://github.com/serializer/moppy.git", branch: "main"
 
