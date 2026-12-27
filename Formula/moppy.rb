@@ -10,7 +10,9 @@ class Moppy < Formula
   depends_on macos: :sonoma
 
   def install
-    system "./build.sh", buildpath/"out", "--disable-sandbox"
+    # A bottle has to run on every Mac. Otherwise build only for this one.
+    archs = build.bottle? ? ["--arch", "arm64", "--arch", "x86_64"] : []
+    system "./build.sh", buildpath/"out", "--disable-sandbox", *archs
     prefix.install "out/Moppy.app"
     (bin/"moppy").write <<~SH
       #!/bin/sh
@@ -24,7 +26,7 @@ class Moppy < Formula
     <<~EOS
       Run "moppy" to open it. It appears in your menu bar.
       After an upgrade, quit Moppy and run "moppy" again.
-      macOS may ask for its permissions again, because each version is built on your Mac.
+      macOS may ask for its permissions again after an upgrade.
     EOS
   end
 
